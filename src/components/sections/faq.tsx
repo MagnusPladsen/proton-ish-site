@@ -16,8 +16,8 @@ export const questions = [
       <>
         No. Most games that run in Highball or CrossOver run through Steam with Proton-ish, but nobody can test every game.
         Look yours up in <a href={links.database} className="text-foreground underline underline-offset-4">highball-db</a> first.
-        Games that use Valve Anti-Cheat can't join secure matchmaking (Proton doesn't support VAC either), and games on NTFS
-        drives aren't supported.
+        Games that use Valve Anti-Cheat can't join secure matchmaking (Proton doesn't support VAC either). Games can live on
+        exFAT drives; on NTFS, Tuxera NTFS has a bug that can corrupt data, so use Paragon NTFS if you need to write there.
       </>
     ),
   },
