@@ -57,6 +57,7 @@ export function Engines() {
               <ul className="mt-5 space-y-2.5 text-[15px]">
                 <Point>Use CrossOver's Wine for the games that run best on it.</Point>
                 <Point>Default Compatibility Settings per CrossOver version, right in Steam's settings.</Point>
+                <Point>CrossOver 26.3 and the Preview builds up to 20261211, where ARM64 games pick FEX or CrossArch as CPU emulation.</Point>
                 <Point>Mix engines freely: each game keeps its own choice.</Point>
               </ul>
               <div className="mt-5 flex items-start gap-3 rounded-xl border border-wine/30 bg-wine/10 p-4 text-sm">
