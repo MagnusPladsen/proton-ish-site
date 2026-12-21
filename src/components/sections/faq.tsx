@@ -31,6 +31,16 @@ export const questions = [
     ),
   },
   {
+    q: "My controller stopped working on macOS 27.3. What do I do?",
+    a: (
+      <>
+        Since macOS 27.3, Steam Input needs Steam added under System Settings → Privacy &amp; Security → System &amp; App
+        Protection Override, with or without Proton-ish. Installing Proton-ish can reset Steam's earlier permissions; if it does,
+        add Steam there again. The app tells you when that happens.
+      </>
+    ),
+  },
+  {
     q: "Does it change my Steam install?",
     a: <>It adds Steam Play to the Steam app and its compatibility tools to Steam's folder. Remove Everything on the Status page puts Steam back as it was.</>,
   },
